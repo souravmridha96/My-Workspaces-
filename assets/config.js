@@ -8,8 +8,8 @@
  *  ⚠️ service_role / secret key কখনো এখানে লিখবেন না।
  * ===================================================================== */
 window.MW_CONFIG = {
-  SUPABASE_URL: 'https://mbaaeznjfqoligwmwscz.supabase.co',
-  SUPABASE_KEY: 'sb_publishable_VeLU7epP5tGvm-kLV6bi9w_M2ksH4ZS',
+  SUPABASE_URL: 'https://sfpofojgacrqjqjttivb.supabase.co',
+  SUPABASE_KEY: 'sb_publishable_vKPAOXRTYoSm--IHBHsacw_QXdwqnG3',
   APP_NAME: 'My Workspace',
   TIMEZONE: 'Asia/Dhaka'
 };
